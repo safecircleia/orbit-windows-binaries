@@ -1,0 +1,10 @@
+when:
+  - event: pull_request
+  - event: push
+    branch: main
+
+steps:
+  - name: links
+    image: lycheeverse/lychee:latest-alpine
+    commands:
+      - "lychee --offline --no-progress README.md"
